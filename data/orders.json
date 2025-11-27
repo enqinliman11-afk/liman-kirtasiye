@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1001",
+        "customer": "Ahmet Yılmaz",
+        "date": "2023-11-20",
+        "total": 450,
+        "status": "Teslim Edildi",
+        "items": [
+            "Mistik Deri Defter"
+        ]
+    },
+    {
+        "id": "1002",
+        "customer": "Ayşe Demir",
+        "date": "2023-11-25",
+        "total": 1250,
+        "status": "Kargoda",
+        "items": [
+            "Altın Kaplama Kalem Seti"
+        ]
+    },
+    {
+        "id": "1003",
+        "customer": "Mehmet Kaya",
+        "date": "2023-11-27",
+        "total": 320,
+        "status": "Hazırlanıyor",
+        "items": [
+            "Eskiz Kalemleri (12'li)"
+        ]
+    }
+]

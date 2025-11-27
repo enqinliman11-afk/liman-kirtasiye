@@ -1,0 +1,56 @@
+[
+    {
+        "id": "1",
+        "name": "Mistik Deri Defter",
+        "price": 450,
+        "image": "/images/notebook.png",
+        "category": "Defter",
+        "stock": 15,
+        "description": "El yapımı, gerçek deri kapaklı bu defter, düşüncelerinizi ve hayallerinizi kaydetmek için mükemmel bir yol arkadaşıdır. Eskitme kağıtları ile nostaljik bir yazma deneyimi sunar."
+    },
+    {
+        "id": "2",
+        "name": "Altın Kaplama Kalem Seti",
+        "price": 1250,
+        "image": "/images/pen-set.png",
+        "category": "Kalem",
+        "stock": 8,
+        "description": "Zarafet ve prestijin simgesi. 24 ayar altın kaplama detaylarıyla bu kalem seti, imzanızı atarken fark yaratmanızı sağlar. Özel kutusunda gelir."
+    },
+    {
+        "id": "3",
+        "name": "Eskiz Kalemleri (12'li)",
+        "price": 320,
+        "image": "/images/pencils.png",
+        "category": "Sanat",
+        "stock": 25,
+        "description": "Sanatçılar için özel olarak üretilmiş, farklı sertlik derecelerine sahip 12'li profesyonel eskiz kalemi seti. Çizimlerinize derinlik katın."
+    },
+    {
+        "id": "4",
+        "name": "Vintage Zımba",
+        "price": 275,
+        "image": "/images/stapler.png",
+        "category": "Masaüstü",
+        "stock": 10,
+        "description": "Ofis masanıza klasik bir dokunuş. Dayanıklı metal gövdesi ve retro tasarımıyla hem şık hem de işlevsel bir masaüstü gereci."
+    },
+    {
+        "id": "5",
+        "name": "Antik Makas",
+        "price": 180,
+        "image": "/images/scissors.png",
+        "category": "Masaüstü",
+        "stock": 12,
+        "description": "Keskin paslanmaz çelik bıçakları ve işlemeli saplarıyla, kağıt işlerinizde hassasiyet ve estetiği bir araya getiren antik görünümlü makas."
+    },
+    {
+        "id": "6",
+        "name": "Doğal Kauçuk Silgi",
+        "price": 45,
+        "image": "/images/eraser.png",
+        "category": "Silgi",
+        "stock": 50,
+        "description": "Kağıdı yıpratmadan temizleyen, %100 doğal kauçuktan üretilmiş çevre dostu silgi. Sanatçılar ve öğrenciler için ideal."
+    }
+]
